@@ -1,0 +1,16 @@
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\library-project.exe.config
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\library-project.exe
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\library-project.pdb
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\EntityFramework.dll
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\EntityFramework.SqlServer.dll
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\EntityFramework.xml
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\EntityFramework.SqlServer.xml
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\obj\Debug\library-project.exe
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\obj\Debug\library-project.pdb
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\obj\Debug\library_project.Migrations.InitialCreate.resources
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\obj\Debug\library-project.csproj.GenerateResource.Cache
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+c:\users\milad\documents\visual studio 2015\Projects\library-project\library-project\obj\Debug\library-project.csprojResolveAssemblyReference.cache
